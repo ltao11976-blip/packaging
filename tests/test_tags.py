@@ -265,6 +265,8 @@ class TestParseTag:
         [
             "py3-none",
             "py3-none-any-extra",
+            "py2.py3-none",
+            "py2.py3-none-any-extra",
         ],
     )
     def test_invalid_component_count_raises(self, tag: str) -> None:
